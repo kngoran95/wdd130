@@ -328,31 +328,35 @@ button:hover {
 
 /* Hero home */
 
-.hero-home {
+.heros {
     position: relative;
 }
 
-.hero-home img {
+.heros img {
+    display: block;
     width: 100%;
     height: auto;
-    object-fit: cover;
 }
 
-.hero-home h1 {
+.hero-message {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    color: #fff;
-    background-color: rgba(0, 0, 0, 0.6);
-    padding: 1rem 2rem;
-    border-radius: 10px;
     text-align: center;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.hero-message h1 {
+    color: #fff;
 }
 
 /* Call action */
 
-.call {
+.call-home {
     text-align: center;
     padding: 40px;
     background-color: #e9f5ff;
@@ -381,9 +385,10 @@ button:hover {
 }
 
 .newsletters form {
-    max-width: 500px;
-    margin: 0 auto;
-    display: grid;
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
     gap: 10px;
 }
 
@@ -393,7 +398,7 @@ button:hover {
 }
 
 .newsletters button {
-    padding: 12px;
+    padding: 10px;
     background-color: #005f99;
     color: #fff;
     border: none;
@@ -408,9 +413,8 @@ button:hover {
 
 .home-grid {
     display: grid;
-    grid-template-columns: 100px 1fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 10px;
-    padding: 40px 20px;
 }
 
 .grid-item {
