@@ -476,6 +476,14 @@ button:hover {
     margin: 40px 0;
 }
 
+.trip-title {
+    grid-column: 1/-1;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #0d6efd;
+}
+
 .trip-card {
     background-color: #f8f9fa;
     border: 1px solid #ddd;
