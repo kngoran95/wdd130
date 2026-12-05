@@ -326,6 +326,207 @@ button:hover {
     margin-bottom: 10px;
 }
 
+/* Hero home */
+
+.hero-home {
+    position: relative;
+}
+
+.hero-home img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.hero-home h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Call action */
+
+.call {
+    text-align: center;
+    padding: 40px;
+    background-color: #e9f5ff;
+}
+
+.call-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #005f99;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.call-button:hover {
+    background-color: #00446e;
+}
+
+/* Newsletter */
+
+.newsletters {
+    padding: 40px;
+    text-align: center;
+}
+
+.newsletters form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: grid;
+    gap: 10px;
+}
+
+.newsletters input {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.newsletters button {
+    padding: 12px;
+    background-color: #005f99;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.newsletters button:hover {
+    background-color: #00446e;
+}
+
+/* Home grid */
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 10px;
+    padding: 40px 20px;
+}
+
+.grid-item {
+    text-align: center;
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.cart-grid {
+    padding: 20px;
+}
+
+.cart-grid h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.text-box {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+/* CTA Section */
+
+.cta {
+    text-align: center;
+    padding: 40px;
+    background-color: #e8f4f8;
+    margin: 20px 0;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0d6efd;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.cta-button:hover {
+    background-color: #084298;
+}
+
+/* Trip Grid */
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.trip-card {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.trip-card h2 {
+    margin-top: 15px;
+}
+
+/* TRIPS TABLE */
+
+.trip-table {
+    margin: 40px 0;
+}
+
+.trip-table h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.trip-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.trip-table th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+
+}
+
+.trip-table th {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.trip-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
 :root {
     --primary-color: #055a05;
     --secondary-color: #f4a261;
